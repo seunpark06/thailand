@@ -1,0 +1,203 @@
+{
+  "_note": "장소 정보. clock/note 는 Notion 여행 일정에서 가져왔습니다.",
+  "home": {
+    "name": "출발 전날, 집",
+    "en": "Home",
+    "day": 1,
+    "clock": "",
+    "note": "짐 싸기 체크리스트",
+    "desc": "여권, e티켓, 호텔 바우처, 여행자 보험, 바트, 트래블 카드…"
+  },
+  "icn": {
+    "name": "인천국제공항",
+    "en": "Incheon Airport",
+    "day": 1,
+    "clock": "17:05",
+    "note": "인천 출발",
+    "desc": ""
+  },
+  "bkk_arrival": {
+    "name": "수완나품 공항",
+    "en": "Suvarnabhumi Airport",
+    "day": 1,
+    "clock": "21:25",
+    "note": "방콕 도착 (입국 21:15)",
+    "desc": ""
+  },
+  "healthland": {
+    "name": "헬스랜드 리조트 & 스파",
+    "en": "Health Land Resort & Spa",
+    "day": 1,
+    "clock": "23:00",
+    "note": "택시로 파타야 1시간 · 취침",
+    "desc": "111/556 Moo.11 Soi Sukhumvit-Pattaya 50/1"
+  },
+  "pattaya_resort": {
+    "name": "리조트 조식 & 수영장",
+    "en": "Resort",
+    "day": 2,
+    "clock": "08:00",
+    "note": "조식 (~10시) · 10:00 호텔 수영",
+    "desc": ""
+  },
+  "marina": {
+    "name": "오션마리나",
+    "en": "Ocean Marina",
+    "day": 2,
+    "clock": "13:30",
+    "note": "호텔 → 오션마리나 20~30분 (그랩/볼트)",
+    "desc": ""
+  },
+  "yacht": {
+    "name": "요트투어",
+    "en": "Yacht Tour",
+    "day": 2,
+    "clock": "15:00",
+    "note": "15:00 요트투어 · 18:30 마리나 → 호텔",
+    "desc": ""
+  },
+  "night_market": {
+    "name": "텝프라씨 야시장",
+    "en": "Thepprasit Night Market",
+    "day": 2,
+    "clock": "20:00",
+    "note": "오후 5시 개장",
+    "desc": ""
+  },
+  "pattaya_room": {
+    "name": "파타야 호텔 방",
+    "en": "Hotel Room",
+    "day": 3,
+    "clock": "08:00",
+    "note": "9시 반 체크아웃 / 여권 꼭 챙기기!",
+    "desc": ""
+  },
+  "hansar": {
+    "name": "한사르 방콕",
+    "en": "Hansar Bangkok",
+    "day": 3,
+    "clock": "12:30",
+    "note": "호텔 짐 맡기기",
+    "desc": "3 Soi Mahadlekluang 2, Rajdamri Road"
+  },
+  "cvs": {
+    "name": "아속역 근처 편의점",
+    "en": "Convenience Store",
+    "day": 3,
+    "clock": "13:00",
+    "note": "점심 편의점",
+    "desc": ""
+  },
+  "bts": {
+    "name": "BTS 스카이트레인",
+    "en": "BTS Skytrain",
+    "day": 3,
+    "clock": "",
+    "note": "칫롬 → 아속 / 아속 → 텅러 25바트",
+    "desc": ""
+  },
+  "ayutthaya": {
+    "name": "아유타야",
+    "en": "Ayutthaya",
+    "day": 3,
+    "clock": "14:00",
+    "note": "아유타야 투어 (14:00~20:30) · 아속역 기준 30분",
+    "desc": ""
+  },
+  "tichuca": {
+    "name": "티츄카 루프탑 바",
+    "en": "Tichuca Rooftop Bar",
+    "day": 3,
+    "clock": "21:00",
+    "note": "여권 지참 필수 / 12시 입장 마감",
+    "desc": ""
+  },
+  "after_rain": {
+    "name": "After the rain 카페",
+    "en": "After the rain",
+    "day": 4,
+    "clock": "10:00",
+    "note": "아침 그랩",
+    "desc": ""
+  },
+  "bubble": {
+    "name": "Bubble in the Forest",
+    "en": "Bubble in the Forest",
+    "day": 4,
+    "clock": "12:00",
+    "note": "12시 예약 (라인 예약완료) · 택시 10분",
+    "desc": ""
+  },
+  "lat_mayom": {
+    "name": "랏마욤 수상시장",
+    "en": "Khlong Lat Mayom",
+    "day": 4,
+    "clock": "14:00",
+    "note": "",
+    "desc": ""
+  },
+  "chom_arun": {
+    "name": "촘아룬",
+    "en": "Chom Arun",
+    "day": 4,
+    "clock": "19:45",
+    "note": "10분 전까지 도착하기",
+    "desc": "왓아룬이 보이는 강변 레스토랑"
+  },
+  "saxpub": {
+    "name": "색소폰 펍",
+    "en": "Saxophone Pub",
+    "day": 4,
+    "clock": "22:00",
+    "note": "그랩 (촘아룬 > 색소폰펍) 30분 · 22:30 빅토리 모뉴먼트 > 칫롬 25바트",
+    "desc": ""
+  },
+  "hansar_room": {
+    "name": "호캉스",
+    "en": "Hotel",
+    "day": 5,
+    "clock": "08:00",
+    "note": "조식 · 12시 체크아웃, 짐 부치기",
+    "desc": ""
+  },
+  "iconsiam": {
+    "name": "아이콘시암",
+    "en": "ICONSIAM",
+    "day": 5,
+    "clock": "13:00",
+    "note": "쇼핑",
+    "desc": ""
+  },
+  "centralworld": {
+    "name": "센트럴월드",
+    "en": "CentralWorld",
+    "day": 5,
+    "clock": "13:00",
+    "note": "쇼핑",
+    "desc": ""
+  },
+  "dinner": {
+    "name": "마지막 저녁",
+    "en": "Last Dinner",
+    "day": 5,
+    "clock": "18:00",
+    "note": "저녁",
+    "desc": ""
+  },
+  "bkk_depart": {
+    "name": "수완나품 공항 (출국)",
+    "en": "Suvarnabhumi Airport",
+    "day": 5,
+    "clock": "22:25",
+    "note": "19:00 공항 이동 (20시 도착) 그랩/볼트 · 22:25 출국",
+    "desc": ""
+  },
+  "icn_arrival": {
+    "name": "인천공항 (귀국)",
+    "en": "Incheon Airport",
+    "day": 6,
+    "clock": "06:20",
+    "note": "한국 도착 · 입국",
+    "desc": ""
+  }
+}

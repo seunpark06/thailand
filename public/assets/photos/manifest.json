@@ -1,0 +1,21 @@
+{
+  "_note": "실제 여행 사진 등록: 사진을 assets/photos/day1~day6 폴더에 넣고, 포토스팟 id 에 경로를 적으세요. 등록하면 게임 속 사진이 찍힌 뒤 실제 사진으로 크로스페이드되고, 앨범에서 실제 사진/게임 사진을 전환할 수 있어요. 비워 두면 게임 속 픽셀 사진만 사용합니다.",
+  "_example": "\"yacht_sunset\": \"assets/photos/day2/yacht.jpg\"",
+  "icn_window": "",
+  "bkk_hello": "",
+  "pool_photo": "",
+  "marina_photo": "",
+  "yacht_sunset": "",
+  "market_photo": "",
+  "ayu_sunset": "",
+  "tichuca_photo": "",
+  "afterrain_photo": "",
+  "bubble_photo": "",
+  "floating_photo": "",
+  "watarun_night": "",
+  "saxpub_photo": "",
+  "iconsiam_photo": "",
+  "cw_tree": "",
+  "bkk_last": "",
+  "icn_home": ""
+}

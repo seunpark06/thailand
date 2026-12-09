@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "day": 1,
+    "title": "여름으로 가는 길",
+    "date": "2025.12.17",
+    "weekday": "수",
+    "quote": "그해 겨울, 우리는 여름이 있는 나라로 떠났다.",
+    "steps": [
+      {
+        "type": "map",
+        "map": "home"
+      },
+      {
+        "type": "map",
+        "map": "icn"
+      },
+      {
+        "type": "travel",
+        "kind": "plane_takeoff",
+        "captions": [
+          {
+            "time": "17:05",
+            "text": "인천 출발"
+          },
+          {
+            "time": "기내",
+            "text": "창밖으로 겨울 해가 저물어 간다"
+          },
+          {
+            "time": "약 6시간",
+            "text": "구름 위에서 밤이 찾아왔다"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "bkk_arrival"
+      },
+      {
+        "type": "travel",
+        "kind": "taxi_night",
+        "captions": [
+          {
+            "time": "22:00",
+            "text": "공항에서 택시를 타고 파타야로"
+          },
+          {
+            "time": "약 1시간",
+            "text": "창밖으로 지나가는 야자수와 밤의 도로"
+          },
+          {
+            "time": "23:00",
+            "text": "헬스랜드 리조트 & 스파 도착"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "healthland"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "day": 2,
+    "title": "파타야의 바다",
+    "date": "2025.12.18",
+    "weekday": "목",
+    "quote": "하루 종일 여름 속에 있었던 날.",
+    "steps": [
+      {
+        "type": "map",
+        "map": "pattaya_resort"
+      },
+      {
+        "type": "travel",
+        "kind": "grab_day",
+        "captions": [
+          {
+            "time": "13:30",
+            "text": "호텔 → 오션마리나 (그랩/볼트 20~30분)"
+          },
+          {
+            "time": "",
+            "text": "바다 냄새가 점점 가까워진다"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "marina"
+      },
+      {
+        "type": "scene",
+        "scene": "Yacht"
+      },
+      {
+        "type": "travel",
+        "kind": "grab_dusk",
+        "captions": [
+          {
+            "time": "18:30",
+            "text": "마리나 → 호텔"
+          },
+          {
+            "time": "20:00",
+            "text": "텝프라씨 야시장으로 (오후 5시 개장)"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "night_market"
+      },
+      {
+        "type": "card",
+        "lines": [
+          "23:00 · 숙소로 돌아와 하루를 마무리했다.",
+          "내일은 방콕으로 간다."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "day": 3,
+    "title": "방콕, 그리고 오래된 도시",
+    "date": "2025.12.19",
+    "weekday": "금",
+    "quote": "오래된 벽돌과 반짝이는 빌딩 사이에서.",
+    "steps": [
+      {
+        "type": "map",
+        "map": "pattaya_room"
+      },
+      {
+        "type": "travel",
+        "kind": "van_day",
+        "captions": [
+          {
+            "time": "10:00",
+            "text": "파타야 → 방콕 (약 3시간)"
+          },
+          {
+            "time": "",
+            "text": "창밖 풍경이 바다에서 도시로 바뀌어 간다"
+          },
+          {
+            "time": "12:30",
+            "text": "한사르 방콕 도착 · 짐 맡기기"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "hansar"
+      },
+      {
+        "type": "map",
+        "map": "cvs"
+      },
+      {
+        "type": "scene",
+        "scene": "BTS",
+        "data": {
+          "from": "Chit Lom",
+          "to": "Asok",
+          "stations": [
+            "Chit Lom",
+            "Phloen Chit",
+            "Nana",
+            "Asok"
+          ],
+          "choices": [
+            "Siam",
+            "Nana",
+            "Asok",
+            "Mo Chit"
+          ],
+          "time": "13:50 · 칫롬역",
+          "night": false
+        }
+      },
+      {
+        "type": "travel",
+        "kind": "van_day",
+        "captions": [
+          {
+            "time": "14:20",
+            "text": "아속역 맥도날드 앞 집합"
+          },
+          {
+            "time": "14:00~20:30",
+            "text": "아유타야 투어 출발"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "ayutthaya"
+      },
+      {
+        "type": "scene",
+        "scene": "BTS",
+        "data": {
+          "from": "Asok",
+          "to": "Thong Lo",
+          "stations": [
+            "Asok",
+            "Phrom Phong",
+            "Thong Lo"
+          ],
+          "choices": [
+            "Thong Lo",
+            "Ekkamai",
+            "Nana",
+            "Phrom Phong"
+          ],
+          "fare": 25,
+          "time": "20:30 · 아속역 → 텅러역",
+          "night": true
+        }
+      },
+      {
+        "type": "map",
+        "map": "tichuca"
+      },
+      {
+        "type": "card",
+        "lines": [
+          "23:00 · 늦은 체크인.",
+          "방콕에서의 첫날 밤이 깊어 간다."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "day": 4,
+    "title": "강 위의 하루",
+    "date": "2025.12.20",
+    "weekday": "토",
+    "quote": "물길을 따라 흘러간 하루.",
+    "steps": [
+      {
+        "type": "map",
+        "map": "after_rain"
+      },
+      {
+        "type": "scene",
+        "scene": "Boat"
+      },
+      {
+        "type": "travel",
+        "kind": "grab_day",
+        "captions": [
+          {
+            "time": "14:00",
+            "text": "랏마욤 수상시장으로"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "lat_mayom"
+      },
+      {
+        "type": "travel",
+        "kind": "grab_night",
+        "captions": [
+          {
+            "time": "16:00",
+            "text": "호텔 체크인"
+          },
+          {
+            "time": "19:35",
+            "text": "촘아룬으로 · 10분 전까지 도착하기!"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "chom_arun"
+      },
+      {
+        "type": "travel",
+        "kind": "grab_night",
+        "captions": [
+          {
+            "time": "22:00",
+            "text": "촘아룬 → 색소폰 펍 (그랩 30분)"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "saxpub"
+      },
+      {
+        "type": "scene",
+        "scene": "BTS",
+        "data": {
+          "from": "Victory Monument",
+          "to": "Chit Lom",
+          "stations": [
+            "Victory Monument",
+            "Phaya Thai",
+            "Ratchathewi",
+            "Siam",
+            "Chit Lom"
+          ],
+          "choices": [
+            "Chit Lom",
+            "Asok",
+            "Siam",
+            "Mo Chit"
+          ],
+          "fare": 25,
+          "time": "22:30 · 빅토리 모뉴먼트 → 칫롬",
+          "night": true
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "day": 5,
+    "title": "마지막 하루",
+    "date": "2025.12.21",
+    "weekday": "일",
+    "quote": "아쉬운 만큼 천천히 걷고 싶었던 날.",
+    "steps": [
+      {
+        "type": "map",
+        "map": "hansar_room"
+      },
+      {
+        "type": "choice",
+        "prompt": "13:00 · 마지막 쇼핑은 어디로 갈까?",
+        "options": [
+          {
+            "label": "아이콘시암",
+            "desc": "강가의 거대한 쇼핑몰 · 태국 공예품과 실크",
+            "map": "iconsiam"
+          },
+          {
+            "label": "센트럴월드",
+            "desc": "방콕 중심가 · 기념품과 간식, 뷰티",
+            "map": "centralworld"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "dinner"
+      },
+      {
+        "type": "scene",
+        "scene": "Suitcase"
+      },
+      {
+        "type": "travel",
+        "kind": "airport_flashback",
+        "captions": [
+          {
+            "time": "19:00",
+            "text": "공항으로 (그랩/볼트)"
+          },
+          {
+            "time": "",
+            "text": "창밖으로 지나가는 방콕의 밤"
+          },
+          {
+            "time": "",
+            "text": "지난 며칠이 사진처럼 스쳐 간다"
+          },
+          {
+            "time": "20:00",
+            "text": "수완나품 공항 도착"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "bkk_depart"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "day": 6,
+    "title": "다시, 일상으로",
+    "date": "2025.12.22",
+    "weekday": "월",
+    "quote": "여름에서 겨울로 돌아오는 아침.",
+    "steps": [
+      {
+        "type": "travel",
+        "kind": "plane_sunrise",
+        "captions": [
+          {
+            "time": "22:25",
+            "text": "방콕 출발"
+          },
+          {
+            "time": "",
+            "text": "구름 위로 해가 떠오른다"
+          },
+          {
+            "time": "06:20",
+            "text": "인천 도착"
+          }
+        ]
+      },
+      {
+        "type": "map",
+        "map": "icn_arrival"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "_note": "캐릭터 외형. sheet 에 PNG 경로(예: assets/sprites/seeun.png, 16x24 프레임 8열x6행)를 넣으면 절차적 스프라이트 대신 사용합니다.",
+  "seeun": {
+    "name": "세은",
+    "role": "플레이어 · 사진 담당",
+    "skin": "#ffe0c8",
+    "hair": "#4a2e2a",
+    "hairStyle": "long",
+    "top": "#ffffff",
+    "accent": "#ff8fa3",
+    "bottom": "#7fb8e8",
+    "bottomType": "shorts",
+    "shoes": "#ffffff",
+    "eyes": "#3a2430",
+    "blush": "#ffa8b0",
+    "hat": "sunhat",
+    "hatColor": "#f4e2b0",
+    "accessory": "camera",
+    "sheet": null
+  },
+  "euna": {
+    "name": "은아",
+    "role": "언니 · 함께 여행하는 동행",
+    "skin": "#ffdcc0",
+    "hair": "#2e1e22",
+    "hairStyle": "bob",
+    "top": "#ffe7a3",
+    "accent": "#7a6ad8",
+    "bottom": "#f4ecdf",
+    "bottomType": "skirt",
+    "shoes": "#c8955a",
+    "eyes": "#2e1e22",
+    "blush": "#ff9aa8",
+    "hat": "none",
+    "hatColor": "#ffffff",
+    "accessory": "bag",
+    "sheet": null
+  }
+}

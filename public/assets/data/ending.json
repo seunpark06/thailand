@@ -1,0 +1,23 @@
+{
+  "_note": "엔딩 설정. places 는 엔딩에서 회상할 장소 순서(places.json 키), lines 는 엔딩 문구, special 은 추억 조각을 모두 모았을 때만 나오는 문구, credits 는 크레딧, final 은 마지막 문구입니다. {player} {partner} 를 쓰면 이름으로 바뀝니다.",
+  "places": ["icn", "bkk_arrival", "healthland", "pattaya_resort", "marina", "yacht", "night_market", "hansar", "ayutthaya", "tichuca", "after_rain", "bubble", "lat_mayom", "chom_arun", "saxpub", "hansar_room", "iconsiam", "centralworld", "dinner", "bkk_depart", "icn_arrival"],
+  "lines": [
+    "여행은 끝났지만, 그때의 우리는 여기에 남아 있어.",
+    "은아언니, 우리 또 여행 가자."
+  ],
+  "special": [
+    "흩어져 있던 추억 조각이 모두 모였다.",
+    "사진 속 우리는 언제나 그 여름에 있을 거야.",
+    "다음 여행지는 어디로 할까?"
+  ],
+  "credits": [
+    { "label": "제작자", "value": "세은" },
+    { "label": "여행 날짜", "value": "2025.12.17 — 2025.12.22" },
+    { "label": "함께 여행한 사람", "value": "은아 & 세은" },
+    { "label": "여행지", "value": "방콕 · 파타야 · 아유타야" }
+  ],
+  "final": [
+    "Thank you for traveling with us.",
+    "— 다시, 태국에서 —"
+  ]
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "icn_window",
+    "map": "icn",
+    "x": 29.5,
+    "y": 8.6,
+    "title": "출발 게이트 앞에서",
+    "day": 1,
+    "caption": "떠나기 직전, 두근거리던 공항"
+  },
+  {
+    "id": "bkk_hello",
+    "map": "bkk_arrival",
+    "x": 8.5,
+    "y": 4.6,
+    "title": "안녕, 태국!",
+    "day": 1,
+    "caption": "도착 기념 한 장"
+  },
+  {
+    "id": "pool_photo",
+    "map": "pattaya_resort",
+    "x": 17.5,
+    "y": 22.6,
+    "title": "리조트 수영장",
+    "day": 2,
+    "caption": "물빛이 하늘빛이던 아침"
+  },
+  {
+    "id": "marina_photo",
+    "map": "marina",
+    "x": 19.5,
+    "y": 15.6,
+    "title": "오션마리나 선착장",
+    "day": 2,
+    "caption": "요트를 타기 전, 바다를 배경으로"
+  },
+  {
+    "id": "yacht_sunset",
+    "title": "요트 위 노을",
+    "day": 2,
+    "caption": "수평선에 해가 닿던 순간",
+    "map": "yacht",
+    "x": -1,
+    "y": -1
+  },
+  {
+    "id": "market_photo",
+    "map": "night_market",
+    "x": 22.5,
+    "y": 17.6,
+    "title": "텝프라씨 야시장",
+    "day": 2,
+    "caption": "노란 전구 아래에서"
+  },
+  {
+    "id": "ayu_sunset",
+    "map": "ayutthaya",
+    "x": 24.5,
+    "y": 15.6,
+    "title": "아유타야의 노을",
+    "day": 3,
+    "caption": "금빛으로 물든 오래된 탑"
+  },
+  {
+    "id": "tichuca_photo",
+    "map": "tichuca",
+    "x": 18.5,
+    "y": 9.6,
+    "title": "티츄카 루프탑",
+    "day": 3,
+    "caption": "빛나는 나무 아래 방콕의 밤"
+  },
+  {
+    "id": "afterrain_photo",
+    "map": "after_rain",
+    "x": 13.5,
+    "y": 10.6,
+    "title": "After the rain",
+    "day": 4,
+    "caption": "맑은 아침의 카페"
+  },
+  {
+    "id": "bubble_photo",
+    "title": "Bubble in the Forest",
+    "day": 4,
+    "caption": "숲속 수로 끝의 비밀 카페",
+    "map": "bubble",
+    "x": -1,
+    "y": -1
+  },
+  {
+    "id": "floating_photo",
+    "map": "lat_mayom",
+    "x": 21.5,
+    "y": 14.6,
+    "title": "랏마욤 수상시장",
+    "day": 4,
+    "caption": "물 위를 흘러가는 시장"
+  },
+  {
+    "id": "watarun_night",
+    "title": "촘아룬에서 본 왓아룬",
+    "day": 4,
+    "caption": "강물 위로 번지는 황금빛 왓아룬",
+    "map": "chom_arun",
+    "x": -1,
+    "y": -1
+  },
+  {
+    "id": "saxpub_photo",
+    "map": "saxpub",
+    "x": 6.5,
+    "y": 12.6,
+    "title": "색소폰 펍",
+    "day": 4,
+    "caption": "재즈가 흐르던 밤"
+  },
+  {
+    "id": "iconsiam_photo",
+    "map": "iconsiam",
+    "x": 20.5,
+    "y": 16.6,
+    "title": "아이콘시암",
+    "day": 5,
+    "caption": "강가의 쇼핑몰에서"
+  },
+  {
+    "id": "cw_tree",
+    "map": "centralworld",
+    "x": 20.5,
+    "y": 13.6,
+    "title": "센트럴월드 트리",
+    "day": 5,
+    "caption": "도심 한가운데 반짝이는 트리"
+  },
+  {
+    "id": "bkk_last",
+    "map": "dinner",
+    "x": 11.5,
+    "y": 8.6,
+    "title": "마지막 저녁",
+    "day": 5,
+    "caption": "방콕에서의 마지막 저녁"
+  },
+  {
+    "id": "icn_home",
+    "map": "icn_arrival",
+    "x": 15.5,
+    "y": 12.6,
+    "title": "다녀왔습니다",
+    "day": 6,
+    "caption": "다시, 겨울의 인천"
+  }
+]

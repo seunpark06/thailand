@@ -1,0 +1,5 @@
+{
+  "_note": "BGM/효과음을 실제 오디오 파일로 바꾸려면 경로를 적으세요 (예: \"title\": \"assets/audio/title.mp3\"). null 이면 내장 절차적 음악/효과음을 사용합니다. 외부 음원은 재배포 가능한 라이선스만 사용하고 CREDITS.md 에 출처를 적어 주세요.",
+  "bgm": { "title": null, "home": null, "airport": null, "flight": null, "pattaya": null, "yacht": null, "market": null, "city": null, "temple": null, "rooftop": null, "cafe": null, "floating": null, "watarun": null, "jazz": null, "farewell": null, "ending": null, "shop": null },
+  "sfx": { "shutter": null, "memory": null, "coin": null, "click": null }
+}

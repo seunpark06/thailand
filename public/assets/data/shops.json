@@ -1,0 +1,17 @@
+{
+  "_note": "상점. wallet 이 같은 상점끼리는 같은 예산(바트)을 공유합니다. budget 은 그 지갑의 시작 금액.",
+  "market_food": { "title": "야시장 먹거리", "wallet": "market", "budget": 1000, "intro": "오늘 야시장 예산은 1,000바트. 먹고 싶은 걸 골라 보자!", "items": ["moo_ping", "pad_thai", "mango_rice", "thai_tea"] },
+  "market_dessert": { "title": "디저트 & 음료", "wallet": "market", "budget": 1000, "items": ["roti", "coconut_ice", "mango_shake", "thai_tea"] },
+  "market_souvenir": { "title": "야시장 기념품", "wallet": "market", "budget": 1000, "intro": "작은 기념품 하나쯤은!", "items": ["elephant_doll", "inhaler", "shell_key", "soap_flower", "magnet"] },
+  "market_cloth": { "title": "코끼리 바지 가게", "wallet": "market", "budget": 1000, "items": ["elephant_pants", "scarf", "sunhat", "tshirt"] },
+  "cvs": { "title": "편의점", "wallet": "cvs", "budget": 200, "intro": "점심은 간단하게 편의점에서!", "items": ["toastie", "cup_noodle", "milk_tea", "banana_milk"] },
+  "floating_food": { "title": "수상시장 먹거리", "wallet": "float", "budget": 700, "intro": "배 위에서 만들어 주는 음식들.", "items": ["boat_noodle", "grilled_fish", "fresh_coconut", "mango"] },
+  "floating_craft": { "title": "수상시장 공예품", "wallet": "float", "budget": 700, "items": ["wood_elephant", "woven_bag", "lotus_ornament", "keyring"] },
+  "iconsiam_craft": { "title": "태국 공예품", "wallet": "day5", "budget": 2500, "intro": "마지막 날 쇼핑 예산은 2,500바트. 선물도 사야 해!", "items": ["benjarong", "celadon", "wood_elephant", "magnet"] },
+  "iconsiam_silk": { "title": "실크 & 패브릭", "wallet": "day5", "budget": 2500, "items": ["silk_scarf", "silk_pouch", "elephant_pants"] },
+  "iconsiam_spa": { "title": "스파 용품", "wallet": "day5", "budget": 2500, "items": ["spa_set", "balm", "inhaler", "soap_flower"] },
+  "mall_snack": { "title": "간식 가게", "wallet": "day5", "budget": 2500, "items": ["dried_mango", "coconut_chips", "thai_tea_pack"] },
+  "cw_souvenir": { "title": "기념품 숍", "wallet": "day5", "budget": 2500, "intro": "마지막 날 쇼핑 예산은 2,500바트. 선물도 사야 해!", "items": ["keyring", "magnet", "elephant_doll", "tshirt"] },
+  "cw_beauty": { "title": "뷰티 스토어", "wallet": "day5", "budget": 2500, "items": ["lip_balm", "face_mask", "balm", "inhaler"] },
+  "cw_drink": { "title": "음료 가게", "wallet": "day5", "budget": 2500, "items": ["bubble_tea", "coconut_juice", "thai_tea"] }
+}
